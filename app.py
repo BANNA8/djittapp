@@ -9,7 +9,7 @@ st.write("Découvrez mon parcours, mes competences et mes projets!")
 st.markdown("---")
 
 with st.sidebar:
-    st.image("yd.jpg")
+    
     st.title("Yancouba DJITTE")
     st.subheader("Technicien Superieur en Agronomie")
 
