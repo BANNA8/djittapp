@@ -1,101 +1,81 @@
 import streamlit as st
 
-st.set_page_config(page_title="My Portfolio", page_icon=":tada:", layout="wide")
-st.title("My portfolio")
-st.write("bienvenue dans mon portfolio")
+st.set_page_config(page_title="Yancouba DJITTE", page_icon=":tada:", layout="wide")
+st.title("Yancouba DJITTE")
+st.write("Bienvenue sur mon portfolio!")
+st.write("Découvrez mon parcours, mes competences et mes projets!")
+         
+
 st.markdown("---")
 
 with st.sidebar:
     st.image("yd.jpg")
-    st.title("Yancouba Djitté")
+    st.title("Yancouba DJITTE")
+    st.subheader("Technicien Superieur en Agronomie")
+
+
+
+st.subheader("Profil")
+st.write("Je suis technicien supérieur en agronomie, passionné par l’agriculture durable, l’innovation et les technologies appliquées au développement rural.")
+st.write("J’ai acquis des compétences en nutrition et développement des plantes, analyse des sols, technologie de l'information, ainsi qu’en gestion de projets.")
     
+st.markdown("---")
 
-menu = st.sidebar.selectbox("", ["Accueil", "Projets", "Contact"])
+st.subheader("Parcours")
+st.write("2025/2026 : Deuxième année en Sciences Agricoles et Agroalimentaires à l’École Supérieure Polytechnique de Diamniadio")
+st.write("2024/2025 : Première année en Sciences Agricoles et Agroalimentaires à l’École Supérieure Polytechnique de Diamniadio")
+st.write("2023/2024 : Obtention du baccalauréat en série S2 au lycée de Médina Wandifa")
+    
+st.markdown("---")
 
-if menu == "Accueil":
-    st.subheader("profil")
-    st.write("Je suis un élève ingenieur en agronomie, passionné par l'agriculture durable et les nouvelles technologies appliquées à l'agriculture")
+st.subheader("Compétences")   
 
-    st.markdown("---")
+st.write("Nutrition et développement des plantes")
+st.write("Analyse des sols")
+st.write("Phytosanitaire")
+st.write("Cartographie et télédétection")
+st.write("Analyse de données")
+st.write("Développement d'applications")
+st.write("Gestion de projets")
+st.write("Analyse statistique et traitement de données)")
+st.subheader("Outils et technologies maîtrisés")
+    
+st.write("Python(programmation et développement d’applications)")
+st.write("Streamlit(création d’applications web interactives)")
+st.write("Pandas(analyse et manipulation de données)")
+st.write("Matplotlib(visualisation de données et graphiques)")
+st.write("QGIS(cartographie et systèmes d’information géographique)")   
+st.write("Suite bureautique (Word, Excel, PowerPoint)")
+st.write("R (analyse statistique et traitement de données")
+if st.button("voir mes projets"):
+    st.header("Projets")
+    
+    st.subheader("Plateforme de commercialisation agricole")
 
-    st.subheader("parcours")
-    st.write("J’ai été au lycée de Médina Wandifa, où j’ai obtenu mon baccalauréat en série S2. Par la suite, j’ai intégré l’École Supérieure Polytechnique de Diamniadio, où je poursuis actuellement mes études supérieures.Je suis en deuxième année dans la filière des sciences agricoles et agroalimentaires.")
+    col1, col2 = st.columns([2, 1])
 
-    st.markdown("---")
-
-    st.subheader("competences")   
-
-    st.write("""
-        Les enseignements de la Licence 1, complétés par mes recherches personnelles, m’ont permis d’acquérir des connaissances solides et pratiques dans plusieurs domaines.
-        En agriculture, je maîtrise des notions liées à la nutrition et au développement des plantes, à l’analyse des sols ainsi qu’à la phytosanitaire.
-        En informatique, j’ai développé des compétences en développement web.
-        Enfin, en gestion, j’ai acquis des bases en organisation et en suivi d’activités.)
-        """)
-    st.markdown("###Agriculture")
-    st.write("Nutrition et développement des plantes")
-    st.progress(60)
-
-    st.write("Analyse des sols")
-    st.progress(50)
-
-    st.write("phytosanitaire")
-    st.progress(40)
-
-    st.markdown("###Informatique")
-    st.write("Développement web")
-    st.progress(50)
-
-    st.markdown("###Gestion")
-    st.write("Gestion de projet")
-    st.progress(50)
-    st.markdown("---")
-
-elif menu =="Projets":
-  st.header("Projets")
-  st.write("""
-  Voici deux projets importants que j’ai réalisés ou que je développe actuellement dans le domaine agricole et agroalimentaire.
-  """)
-
-
-
-  st.subheader("Plateforme de commercialisation agricole")
-
-  col1, col2 = st.columns([2, 1])
-
-  with col1:
-    st.write("""
-    Je développe actuellement une plateforme de vente en ligne destinée aux cultivateurs de ma commune rurale, une zone très reculée où les producteurs rencontrent des difficultés pour écouler leurs produits agricoles après la récolte.
-
-     **Objectif :** faciliter la commercialisation des produits agricoles en connectant directement les producteurs aux restaurants et aux entreprises agroalimentaires du pays.
-    """)
+    with col1:
+     st.write("Développement d’une plateforme de commercialisation agricole destinée aux cultivateurs de ma commune rurale afin de faciliter la vente de leurs produits après la récolte et de les connecter aux restaurants et aux entreprises agroalimentaires.")
 
     with col2:
      st.image(
-        "ky.jpg", 
-        use_container_width=True, caption="photo de la plateforme en cours de developpement"
-        )
+        "ky.jpg", width=300,
+        use_container_width=True,caption="plateforme en cours de developement",
+    )
 
-  st.markdown("---")
-
-
-  st.subheader("Gestion de production agricole familiale")
-
-  
+    st.markdown("---")
 
 
-  st.write("""
-     L’année dernière, j’ai piloté la production agricole de notre exploitation familiale en tant qu’apprenti agronome.  
+    st.subheader("Gestion de production agricole familiale")
 
-     La saison s’est bien déroulée avec un rendement supérieur aux attentes grâce à une meilleure organisation et un suivi technique des cultures.
-     """)
+    st.write("Pilotage de la production agricole de notre exploitation familiale pendant 3 ans avec une amélioration du rendement au cours des saisons agricoles.")
 
   
-elif menu == "Contact":
-  st.header("Contact")    
-  st.write("contactez moi pour plus d'information sur mes projets ou pour toute collaboration ")
+with st.sidebar:
+      
+  st.markdown("Contactez moi pour plus d'information ou pour toute collaboration ")
   st.write("Email:djitteyancouba8@gmail.com")
-  st.write("📞Téléphone:+221 77 921 23 27 ")
-  st.write("Adresse: Touba Moricounda, Sedhiou, Sénégal")
+  st.write("Adresse:Dakar, Cité Comico")
   
 
 
